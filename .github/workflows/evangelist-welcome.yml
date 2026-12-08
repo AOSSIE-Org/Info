@@ -4,7 +4,7 @@ on:
   pull_request_target:
     types: [opened]
     paths:
-      - 'Evangelists.md'
+      - 'Roles/Evangelists.md'
 
 jobs:
   welcome:
@@ -39,14 +39,20 @@ jobs:
               core.warning(`Could not read evangelist-reviewer file: ${e.message}`);
             }
 
-            const message = `Hey @${author}, welcome to the Evangelists Program. Please answer the following questions to move forward with your application:
+            const ccLine = reviewers.length > 0
+              ? `cc ${reviewers.map(r => '@' + r).join(' ')} — please review this application when ready.`
+              : 'Please review this application when ready.';
 
-            1. What student community are you a part of (With links to verifiable sources)?
-            2. What is your role in the student community?
-            3. What is your motivation for applying to the AOSSIE Evangelist program?
-            4. What is your vision/what do you intend to do and achieve as an AOSSIE Evangelist?
-
-            cc ${reviewers.map(r => '@' + r).join(' ')} — please review this application when ready.`;
+            const message = [
+              `Hey @${author}, welcome to the Evangelists Program. Please answer the following questions to move forward with your application:`,
+              '',
+              '1. What student community are you a part of (With links to verifiable sources)?',
+              '2. What is your role in the student community?',
+              '3. What is your motivation for applying to the AOSSIE Evangelist program?',
+              '4. What is your vision/what do you intend to do and achieve as an AOSSIE Evangelist?',
+              '',
+              ccLine
+            ].join('\n');
 
             await github.rest.issues.createComment({
               owner: context.repo.owner,
@@ -66,15 +72,17 @@ jobs:
               core.warning(`addLabels failed: ${e.message}`);
             }
 
-            try {
-              await github.rest.pulls.requestReviewers({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                pull_number: context.issue.number,
-                reviewers: reviewers
-              });
-            } catch (e) {
-              core.warning(`requestReviewers failed: ${e.message}`);
+            if (reviewers.length > 0) {
+              try {
+                await github.rest.pulls.requestReviewers({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  pull_number: context.issue.number,
+                  reviewers: reviewers
+                });
+              } catch (e) {
+                core.warning(`requestReviewers failed: ${e.message}`);
+              }
             }
 
             try {
