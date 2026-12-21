@@ -268,12 +268,10 @@ Below is the directory index providing clickable access to all local media asset
 | **AOSSIE Logomark** | [`aossie_logomark.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/aossie_logomark.png) | [`aossie_logomark.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/aossie_logomark.svg) |
 | **Secondary Logo** | [`aossie_secondary_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/aossie_secondary_logo.png) | [`aossie_secondary_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/aossie_secondary_logo.svg) |
 | **DIT Logo** | [`dit_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/dit_logo.png) | [`dit_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/dit_logo.svg) |
-| **Djed Alliance Logo** | [`djed_alliance_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/djed_alliance_logo.png) | [`djed_alliance_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/djed_alliance_logo.svg) |
 | **FATE Logo** | [`fate_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/fate_logo.png) | [`fate_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/fate_logo.svg) |
 | **PictoPy Logo** | [`pictopy_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/pictopy_logo.png) | [`pictopy_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/pictopy_logo.svg) |
 | **Resonate Logo** | [`resonate_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/resonate_logo.png) | [`resonate_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/resonate_logo.svg) |
 | **Skills Logo** | [`skills_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/skills_logo.png) | [`skills_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/skills_logo.svg) |
-| **Stability Nexus Logo** | [`stability_nexus_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/stability_nexus_logo.png) | [`stability_nexus_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/stability_nexus_logo.svg) |
 | **StablePay Logo** | [`stablepay_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/stablepay_logo.png) | [`stablepay_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/stablepay_logo.svg) |
 | **TNT Logo** | [`tnt_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/tnt_logo.png) | [`tnt_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/tnt_logo.svg) |
 | **Zplit Logo** | [`zplit_logo.png`](./Brand/Media%20Assets/Project%20Icons%20PNGs/zplit_logo.png) | [`zplit_logo.svg`](./Brand/Media%20Assets/Project%20Icons%20SVGs/zplit_logo.svg) |
