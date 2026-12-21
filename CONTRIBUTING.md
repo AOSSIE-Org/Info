@@ -25,7 +25,7 @@ are announced in [Discord's announcement channel](https://discord.com/channels/1
   [private 1](https://discord.com/channels/1022871757289422898/1502185840061841468),
   [private 2](https://discord.com/channels/1022871757289422898/1502186169293865040)). Create and
   start a Discord event for each call, and post a written summary afterwards (transcription bots
-  such as [Meetily](https://meetily.ai/) are fine). Ask an admin to add recurring calls to the
+  are fine). Ask an admin to add recurring calls to the
   event calendar.
 - Harassment leads to a ban.
 
