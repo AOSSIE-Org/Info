@@ -17,62 +17,22 @@
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 </p>
 
----
+# AOSSIE Info
 
-This repository contains **official policies, guidelines and rules** for
-**AOSSIE contributors, mentors, evangelists, ambassadors and admins**.
+AOSSIE's official rules, roles and guides. Everyone taking part in AOSSIE is expected to know and
+follow them; breaking them may lead to moderation. Changes are announced in
+[Discord's announcement channel](https://discord.com/channels/1022871757289422898/1235508903450775622).
 
+| File | What it covers |
+|------|----------------|
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How we collaborate: communication, issues, pull requests, AI use |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Expected behaviour |
+| [Roles.md](Roles.md) | Contributors, triageurs, ideators, mentors, maintainers, admins, social media managers, evangelists, and how to show your role on LinkedIn |
+| [Programs/GoogleSummerOfCode](Programs/GoogleSummerOfCode/) | Rules and ideas for GSoC applicants, contributors and mentors |
+| [Brand/Brand.md](Brand/Brand.md) | Logos, colors, fonts, templates, social media posts and media assets |
+| [Guides/Local-AI-Setup.md](Guides/Local-AI-Setup.md) | Local agentic coding with VS Code and Ollama |
+| [Guides/PNG-to-SVG-Conversion-Guide.md](Guides/PNG-to-SVG-Conversion-Guide.md) | Making clean SVG logos |
+| [Guides/Videos.md](Guides/Videos.md) | Making teaser and explainer videos for projects |
+| [Alumni](Programs/GoogleSummerOfCode/Alumni.md) | AOSSIE alumni |
 
-## 📌 Who Should Read and Follow the Policies, Guidelines and Rules?
-
-- :hatching_chick: Newcomers
-- 🧑‍💻 Contributors
-- 👨‍🏫 Mentors
-- 🌍 Evangelists and Ambassadors
-- 🛡️ Admins
-
-Note that:
-- Ignorance is not an excuse
-- Violations may result in moderation actions
-- Policies, guidelines and rules may be updated over time, and updates are announced in [our Discord's announcement channel](https://discord.com/channels/1022871757289422898/1235508903450775622).
-
-
-
-## :open_file_folder:  Index
-
-* **Rules:** AOSSIE contributors are expected to abide to the following rules, guidelines and policies:
-  * [Google Summer of Code](Programs/GoogleSummerOfCode/): rules for GSoC applicants, participants and mentors.
-
-  * [Communication Rules](Rules/Communication.md): explanation of where and how to communicate within our community.
-  * [Contribution Guidelines](Rules/Contribution.md): guidelines for contributing to our projects.
-  * [Social Media Guidelines](Rules/SocialMedia.md): guidelines for posting about or for AOSSIE in social media.
-  * [LinkedIn](Rules/LinkedIn.md): rules for how to declare your affiliation to AOSSIE in LinkedIn.
-  * [AI Usage Policy](Rules/AI.md): rules for effetive and responsible usage of AI.
-* **Brand Guidelines:**
-  * [Brand Kit & Guidelines](Brand.md): official branding guidelines, logo usage, color scheme, typography, and Figma design asset links.
-* **Roles:** AOSSIE contributors may be assigned various roles, and the following files provide information about their eligibility conditions, application instructions and responsibilities:
-  * [Contributors](Roles/Contributor.md)
-  * [Ideators](Roles/Ideator.md)
-  * [Mentors](Roles/Mentors.md)
-  * [Maintainers](Roles/Maintainer.md)
-  * [Admins](Roles/Admins.md)
-  * [Triageurs](Roles/Triageurs.md)
-  * [Evangelists](Roles/Evangelists.md)
-  * [Ambassadors](Roles/Ambassadors.md)
-  * [SocialMediaManagers](Roles/SocialMediaManager.md)
-* **Guides:**
-  * [Local AI Setup](./Guides/Local-AI-Setup.md): setup local agentic coding environment using VS Code and Ollama.
-  * [PNG to SVG Logo Conversion & Vector Guidelines](./Guides/PNG-to-SVG-Conversion-Guide.md): guidelines and best practices for creating and converting PNG logos into optimized SVGs.
-  * [Project Video Production Guides](./Guides/Videos.md): guidelines and best practices for producing project Teaser and Explainer videos.
-
-
-
-## 🤝 Final Note
-
-AOSSIE is built on **transparency, collaboration, and responsibility**.
-All members are expected to contribute in good faith and follow the
-guidelines outlined in this repository.
-
-Happy contributions! 🚀
-
-© 2026 AOSSIE
+© 2026 AOSSIE. Licensed under [CC BY-SA 4.0](LICENSE.md).

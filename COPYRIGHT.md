@@ -1,8 +1,8 @@
-Copyright © 2025 AOSSIE <br />
-All rights reserved.
+Copyright © 2025 AOSSIE
 
-All works in this repository may be used according to the conditions 
-stated in the LICENSE.md file available in this repository.
+The works in this repository are licensed under the
+[Creative Commons Attribution-ShareAlike 4.0 International License](LICENSE.md)
+(CC BY-SA 4.0), unless stated otherwise.
 
 These works are WITHOUT ANY WARRANTY, without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
