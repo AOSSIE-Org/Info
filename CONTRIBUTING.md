@@ -37,7 +37,7 @@ are announced in [Discord's announcement channel](https://discord.com/channels/1
 
 ## Pull requests
 
-Projects differ: some accept PRs directly, some only for existing issues, some only from the
+Our ongoing projects differ in their approach to PRs: some accept PRs directly, some only for existing issues, some only from the
 person assigned to the issue. Check the project's `README.md` or ask its maintainers.
 
 1. **Small fixes** (typos, small bugs) can go straight to a PR. **For larger changes**, open or
@@ -57,6 +57,12 @@ person assigned to the issue. Check the project's `README.md` or ask its maintai
 **Do not gatekeep.** Work on one issue at a time and finish it, and let others work too. Say what
 you plan to work on before you start, and coordinate with others in the same area. Instead of
 opening a duplicate PR, help review and improve the existing one.
+
+## Code style
+
+Follow the project's style, linters and formatters (and its `AGENTS.md`, if any): clear names,
+small functions, no dead code or stray debug logging, no needless complexity. If the project uses
+pre-commit hooks, install them with `pre-commit install`, and re-stage the files they fix.
 
 ## Using AI
 
@@ -81,11 +87,34 @@ welcome. What matters is the quality of the result and that a person stands behi
 
 AI is your tool. Do not become a mere relay between maintainers and an AI.
 
-## Code style
+## Incubation
 
-Follow the project's style, linters and formatters (and its `AGENTS.md`, if any): clear names,
-small functions, no dead code or stray debug logging, no needless complexity. If the project uses
-pre-commit hooks, install them with `pre-commit install`, and re-stage the files they fix.
+Small PRs to existing projects are not the only way to contribute, and with AI they are often not
+the best one. We encourage you to build something whole and submit it to one of our incubator
+repos: a novel prototype, or a new, ready-for-users version of one of our ongoing projects.
+
+| Repo | For |
+|------|-----|
+| [Incubator-MobileApps](https://github.com/AOSSIE-Org/Incubator-MobileApps) | Android and iOS apps |
+| [Incubator-ProgressiveWebApps](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps) | Installable, offline-capable web apps |
+| [Incubator-DesktopApps](https://github.com/AOSSIE-Org/Incubator-DesktopApps) | Linux, macOS and Windows apps |
+| [Incubator-Libraries](https://github.com/AOSSIE-Org/Incubator-Libraries) | Reusable libraries and packages |
+| [Incubator-LLMs](https://github.com/AOSSIE-Org/Incubator-LLMs) | Language models, fine-tunes, datasets and evaluations |
+| [Incubator-SmartContracts](https://github.com/AOSSIE-Org/Incubator-SmartContracts) | Smart contracts and their frontends |
+| [Incubator-DecentralizedServers](https://github.com/AOSSIE-Org/Incubator-DecentralizedServers) | Self-hostable, federated and peer-to-peer servers |
+| [Incubator-Other](https://github.com/AOSSIE-Org/Incubator-Other) | Everything else |
+
+Each contributor works in a folder of their own (`projects/<github-username>/<project-name>/`),
+so you do not depend on anyone's review to make progress. Mentors help with planning, prompting,
+choosing between options and polishing rather than with line-by-line code review. Submit projects
+that are complete and polished, with screenshots, a video and the prompts you used; projects that
+are merely generated are treated as spam. Each repo's `README.md` explains what it expects and
+how to submit. The essay
+[AI-Enhanced Software Development](Essays/AI-Enhanced-Software-Development.md) explains why we
+are doing this.
+
+PRs to our existing projects remain welcome when they fix a clear bug or add something people
+really want. Do not ask an AI to search a codebase for things to change just to have PRs to open.
 
 ## Reviewing
 

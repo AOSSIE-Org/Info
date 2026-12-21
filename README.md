@@ -25,7 +25,8 @@ follow them; breaking them may lead to moderation. Changes are announced in
 
 | File | What it covers |
 |------|----------------|
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How we collaborate: communication, issues, pull requests, AI use |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How we collaborate: communication, issues, pull requests, AI use, incubation |
+| [Essays/AI-Enhanced-Software-Development.md](Essays/AI-Enhanced-Software-Development.md) | Why we are adapting our processes to AI, and the incubator repos |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Expected behaviour |
 | [Roles.md](Roles.md) | Contributors, triageurs, ideators, mentors, maintainers, admins, social media managers, evangelists, and how to show your role on LinkedIn |
 | [Programs/GoogleSummerOfCode](Programs/GoogleSummerOfCode/) | Rules and ideas for GSoC applicants, contributors and mentors |
