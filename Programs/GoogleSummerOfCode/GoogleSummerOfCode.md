@@ -15,18 +15,14 @@ Please read this whole file carefully before.
 
 ## AOSSIE Repos
 
-AOSSIE is an umbrella organization for projects hosted under the following GitHub spaces:
+AOSSIE is an umbrella organization for projects hosted at https://github.com/AOSSIE-Org .
 
-* https://github.com/AOSSIE-Org
-* https://github.com/StabilityNexus
-* https://github.com/DjedAlliance
-
-Contributions to repos in any of these spaces count for GSoC selection.
+Contributions to any repo there count for GSoC selection.
 
 
 ## Selection Criteria
 
-Please read our [AI Usage Policy](AI-UsagePolicy.md) carefully and adhere to its principles and rules.
+Please read our [AI Usage Policy](../../Rules/AI.md) carefully and adhere to its principles and rules.
 
 The main selection criteria are:
 
@@ -68,7 +64,7 @@ AOSSIE is interested in selecting the best contributors according to the criteri
 
 Our rules to prevent conflicts of interests are stricter than Google's. In addition to all the rules by Google, AOSSIE's mentors, contributors and candidates must also respect the following rules to be eligible:
 
-* All communications between mentors and candidates must occur through our communication channels. See our [Communication Guidelines and Rules](https://github.com/AOSSIE-Org/Info/blob/main/CommunicationGuidelinesAndRules.md) for more details. If you are a candidate who had any form of private communication with any mentor, even if not related to GSoC and even if merely coincidental, you must disclose this in your application.
+* All communications between mentors and candidates must occur through our communication channels. See our [Communication Guidelines and Rules](../../Rules/Communication.md) for more details. If you are a candidate who had any form of private communication with any mentor, even if not related to GSoC and even if merely coincidental, you must disclose this in your application.
 * A contributor who participated in GSoC in a previous year with AOSSIE is not eligible to apply again for GSoC with AOSSIE.
 * If you are a mentor with any affiliation or relationship, even if temporary and even if unpaid, with any entity from where there might be candidates applying for GSoC with AOSSIE, you must disclose this relationship to an admin prior to the GSoC application phase.
    * Failure to disclose may lead to the ineligibility of candidates from that entity.
@@ -131,6 +127,6 @@ you are **not** allowed to:
 * share tips on how to be selected for GSoC.
 * engage with any form of communication (such as, non-exhaustively, podcast, interview, video, article or post) in any kind of medium (such as, non-exhaustively, channel, newsletter, publication, course, mentoring organization, ...) that promises people to help them be accepted at GSoC (such as "crack GSoC" and similar statements), even if your engagement itself does not make such promises.
 
-You may talk about AOSSIE and its projects and, if you are asked or if you want to say something about AOSSIE's selection procedure, you may refer people to https://github.com/AOSSIE-Org/Info/edit/main/GoogleSummerOfCode.md and, more generally, https://github.com/AOSSIE-Org/Info/ . This is where all official information about AOSSIE's selection procedure can be found.
+You may talk about AOSSIE and its projects and, if you are asked or if you want to say something about AOSSIE's selection procedure, you may refer people to https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/GoogleSummerOfCode.md and, more generally, https://github.com/AOSSIE-Org/Info/ . This is where all official information about AOSSIE's selection procedure can be found.
 
 This is a very strict rule. If in doubt about whether some communication of yours might be against this rule, please contact AOSSIE's admins firstly.

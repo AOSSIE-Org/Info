@@ -69,4 +69,4 @@ Your proposal needs to discuss:
 
 ## Communication Channel
 
-Join our Discord servers (https://discord.gg/xnmAPS7zqB and https://discord.gg/fuuWX4AbJt) and discuss this idea in TODO.
+Join our Discord server (https://discord.gg/xnmAPS7zqB) and discuss this idea in TODO.

@@ -4,7 +4,7 @@ on:
   pull_request_target:
     types: [opened]
     paths:
-      - 'Evangelists.md'
+      - 'Roles/Evangelists.md'
 
 jobs:
   welcome:

@@ -38,10 +38,6 @@ If you would like to create a Twitter account for your own project, please conta
 | Account  	                                              | Relevant For
 |---	                                                    |---	
 | [@aossie_org](https://x.com/aossie_org)                 | All our projects
-| [@StabilityNexus](https://x.com/StabilityNexus)         | Any of our projects related to blockchains and cryptocurrency
-| [@DjedAlliance](https://x.com/DjedAlliance)             | Projects based on the Djed Stablecoin project or related to stablecoins in general
-| [@hodlCoinStaking](https://x.com/hodlCoinStaking)       | hodlCoin Project
-| [@GluonStable](https://x.com/GluonStable)               | Gluon Stablecoin Protocol
 | [@GoogleOSS](https://x.com/GoogleOSS)                   | Any updates related to GSoC or projects being funded by GSoC
 | [@Ergo-platform](https://x.com/Ergo_platform)  	        | Projects built on the Ergo blockchain  	
 | [@ErgoFoundation](https://x.com/ErgoFoundation)    	    | Projects built on the Ergo blockchain
@@ -69,8 +65,6 @@ When posting in LinkedIn about an AOSSIE project:
 | Account  	                                                                  | Relevant For
 |---	                                                                        |---	
 | [AOSSIE](https://www.linkedin.com/company/aossie/)                          | All our projects
-| [Stability Nexus](https://www.linkedin.com/company/stability-nexus/)        | Any of our projects related to blockchains and cryptocurrency
-| [Djed Alliance](https://www.linkedin.com/company/djed-alliance/)            | Projects based on the Djed Stablecoin project or related to stablecoins in general
 | [Google Summer of Code](https://www.linkedin.com/company/google-summer-of-code-2019/)   | Any updates related to GSoC or projects being funded by GSoC
 | [Ergo Platform](https://www.linkedin.com/company/ergoplatform/)  	          | Projects built on the Ergo blockchain  	
 | [Ergo Foundation](https://www.linkedin.com/company/ergo-foundation/)    	  | Projects built on the Ergo blockchain

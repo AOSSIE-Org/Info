@@ -1,7 +1,7 @@
 # Contribution Guidelines
 
 * Follow the CONTRIBUTING.md file of the repo to which you are contributing.
-  - If the repo does not have a CONTRIBUTING.md file, then follow the recommendations in the [standard CONTRIBUTING.md file](https://github.com/AOSSIE-Org/Template-Repo/blob/main/CONTRIBUTING.md).
+  - If the repo does not have a CONTRIBUTING.md file, then follow the recommendations in the [standard CONTRIBUTING.md file](https://github.com/AOSSIE-Org/.github/blob/main/CONTRIBUTING.md).
 
 * Gatekeeping (i.e. preventing others from contributing) is not appreciated. Instead of trying to solve all issues at once, focus on and completely resolve one issue at a time.
 

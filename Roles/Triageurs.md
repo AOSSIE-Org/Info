@@ -17,20 +17,14 @@ These are minimum eligibility requirements. They are necessary, but possibly not
 
 As a triageur, you should, as frequently as possible, review the new issues and new PRs in the following orgs:
 * [https://github.com/AOSSIE-Org](https://github.com/AOSSIE-Org)
-* [https://github.com/StabilityNexus](https://github.com/StabilityNexus)
-* [https://github.com/DjedAlliance](https://github.com/DjedAlliance)
 
 For convenience, here is a list of links to the lists of open PRs and issues: 
 * [Open PRs at AOSSIE](https://github.com/search?q=org%3AAOSSIE-Org++&type=pullrequests&state=open)
-* [Open PRs at Stability Nexus](https://github.com/search?q=org%3AStabilityNexus++&type=pullrequests&state=open)
-* [Open PRs at Djed Alliance](https://github.com/search?q=org%3ADjedAlliance++&type=pullrequests&state=open)
 * [Open Issues at AOSSIE](https://github.com/search?q=org%3AAOSSIE-Org++&type=issues&state=open)
-* [Open Issues at Stability Nexus](https://github.com/search?q=org%3AStabilityNexus++&type=issues&state=open)
-* [Open Issues at Djed Alliance](https://github.com/search?q=org%3ADjedAlliance++&type=issues&state=open)
 
 When you review a PR, do the following:
 * If the PR is AI slop, close the PR, leaving a comment that AI slop is not acceptable
-  and instructing the contributor to read our [AI Usage Policy](AI-UsagePolicy.md).
+  and instructing the contributor to read our [AI Usage Policy](../Rules/AI.md).
    * Not all AI-generated code is AI slop. Given the subjectivity of deciding whether AI-generated code is slop, 
      please judge responsibly.
 * If the PR's description does not follow the PR template, close the PR and leave a comment asking
@@ -46,14 +40,14 @@ When you review a PR, do the following:
 
 When you review an issue, do the following:
 * If the issue is AI slop generated merely for the sake of getting assignments and increasing PR count,
-  close the issue with a comment containing a link to our [AI Usage Policy](AI-UsagePolicy.md).
+  close the issue with a comment containing a link to our [AI Usage Policy](../Rules/AI.md).
 * If the issue is genuine and valuable, inform the maintainer of the project by tagging him/her in the PR
   or by informing him in the respective project channel.
   If the maintainer is unreachable or inactive, send a message to the [channel of valuable issues ready for assignment](https://discord.gg/ng4YwHSTYE) with a link to the issue.
 
 Give higher priority to older PRs and issues.
 
-Do not use AI to review issues. Do not use AI to review PRs. We already have CodeRabbit doing AI reviews. As a triageur, you are supposed to review PRs 100% humanly.
+You may use AI tools to help you review issues and PRs, in addition to the reviews by CodeRabbit. You remain responsible for every triage decision you make, and our [AI Usage Policy](../Rules/AI.md) applies to your reviews and comments.
 
 Do not abuse the powers of the triageur role. In particular, do not do any of the following (non-exhaustively):
 * Do not close any PR or issue as a way of preventing other contributors from contributing.

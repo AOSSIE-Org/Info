@@ -1,21 +1,17 @@
 # LinkedIn Policy
 
-AOSSIE and its affiliated organizations have 3 LinkedIn Accounts:
+AOSSIE's LinkedIn account is [https://www.linkedin.com/company/aossie/](https://www.linkedin.com/company/aossie/).
 
-* [https://www.linkedin.com/company/aossie/?viewAsMember=true](https://www.linkedin.com/company/aossie/?viewAsMember=true)
-* [https://www.linkedin.com/company/stability-nexus/?viewAsMember=true](https://www.linkedin.com/company/stability-nexus/?viewAsMember=true)
-* [https://www.linkedin.com/company/djed-alliance/?viewAsMember=true](https://www.linkedin.com/company/djed-alliance/?viewAsMember=true)
+Please follow it and tag it on any LinkedIn post that relates to AOSSIE's projects.
 
-Please follow these accounts and tag them on any LinkedIn post that relates to their respective projects.
-
-As open organizations, we welcome contributions from anyone and we encourage contributors to list these organizations 
+As an open organization, we welcome contributions from anyone and we encourage contributors to list AOSSIE 
 in the experience section of their LinkedIn profiles. Please abide to the following rules:
 
-* The fundamental principle is: do not misrepresent your affiliation to or your role within our organizations.
+* The fundamental principle is: do not misrepresent your affiliation to or your role within AOSSIE.
   - If the org admins or founders determine that you are misrepresenting your involvement in
-    our organizations in your LinkedIn profile and request you to make changes, please comply.
+    AOSSIE in your LinkedIn profile and request you to make changes, please comply.
 
-* In order to be allowed to add any of these organizations to your profile,
+* In order to be allowed to add AOSSIE to your profile,
   you should have made at least 1 contribution (e.g. have 1 PR merged,
   mentored one contributor who had 1 PR merged, completed one admin task, evangelized AOSSIE at least once, ...) 
   - Display roles that correctly describe your contributions.

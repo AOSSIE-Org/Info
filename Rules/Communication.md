@@ -1,8 +1,6 @@
 # Communication Guidelines and Rules
 
-* AOSSIE's official communication channels are:
-    * [AOSSIE's Main Discord](https://discord.gg/xnmAPS7zqB).
-    * [Stability Nexus's Discord](https://discord.gg/fuuWX4AbJt), for projects related to blockchains and cryptocurrencies.
+* AOSSIE's official communication channel is [AOSSIE's Discord](https://discord.gg/xnmAPS7zqB).
 
 * All communication should happen in the official communication channels, to ensure openness and visibility.
 
@@ -33,6 +31,6 @@
 
 * Any attempt to harass or offend any participant in our communication channels will lead to banning from these channels.
 
-* Please adhere to our [AI Usage Policy](AI-UsagePolicy.md) in your communications.
+* Please adhere to our [AI Usage Policy](AI.md) in your communications.
 
 If you suspect that these guidelines are being violated by others, please contact mentors, maintainers or admins. Do not message the violating contributor directly.
