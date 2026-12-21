@@ -1,3 +1,5 @@
+# Alumni
+
 | Name | GitHub Username | Discord Username | Year of First Contribution | 
 |---|---|---|---|
 | Amrit Kumar Yadav | @developerapmrit | developer_amrit | 2026 |
