@@ -57,7 +57,7 @@ software:
 - [Incubator-Libraries](https://github.com/AOSSIE-Org/Incubator-Libraries)
 - [Incubator-LLMs](https://github.com/AOSSIE-Org/Incubator-LLMs)
 - [Incubator-SmartContracts](https://github.com/AOSSIE-Org/Incubator-SmartContracts)
-- [Incubator-DecentralizedServers](https://github.com/AOSSIE-Org/Incubator-DecentralizedServers)
+- [Incubator-ResilientInfrastructure](https://github.com/AOSSIE-Org/Incubator-ResilientInfrastructure)
 - [Incubator-Other](https://github.com/AOSSIE-Org/Incubator-Other)
 
 Each of them accepts whole projects, of two kinds: novel prototypes; and new, more ready-for-users, better versions of our
