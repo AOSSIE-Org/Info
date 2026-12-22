@@ -65,7 +65,7 @@ ongoing projects. Every contributor works in a folder of their own, so
 nobody waits for anybody else, and a submission is judged as a product: does it work, is it
 useful, is it finished? A submission comes with screenshots, a video, and the prompts that
 produced it, so that others can learn from how it was made. The most promising projects can then
-graduate into repositories of their own.
+graduate into repositories of their own (see [Project Statuses](../ProjectStatuses.md)).
 
 Freedom to submit a lot is not an invitation to submit anything. Because generating a project
 has become easy, a project that was merely generated has little value. What we are looking for

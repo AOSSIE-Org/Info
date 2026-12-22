@@ -111,7 +111,8 @@ that are complete and polished, with screenshots, a video and the prompts you us
 are merely generated are treated as spam. Each repo's `README.md` explains what it expects and
 how to submit. The essay
 [AI-Enhanced Software Development](Essays/AI-Enhanced-Software-Development.md) explains why we
-are doing this.
+are doing this, and [Project Statuses](ProjectStatuses.md) explains how incubating projects can
+graduate into repos of their own.
 
 PRs to our existing projects remain welcome when they fix a clear bug or add something people
 really want. Do not ask an AI to search a codebase for things to change just to have PRs to open.
