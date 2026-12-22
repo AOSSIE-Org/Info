@@ -43,7 +43,7 @@ projects.
 Most ideas below are small. Thanks to AI, some get completed by contributors already during the
 application phase. Your proposal may therefore combine several ideas, or extend an idea beyond the
 scope described here. Whatever you propose, it must aim to finish and polish everything you
-build, and to get it adopted by users.
+build, and to get it adopted by users. Show us that you are a finisher already in the application phase.
 
 ## Ideas for mature projects
 
