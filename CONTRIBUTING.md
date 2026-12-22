@@ -101,7 +101,7 @@ repos: a novel prototype, or a new, ready-for-users version of one of our ongoin
 | [Incubator-Libraries](https://github.com/AOSSIE-Org/Incubator-Libraries) | Reusable libraries and packages |
 | [Incubator-LLMs](https://github.com/AOSSIE-Org/Incubator-LLMs) | Language models, fine-tunes, datasets and evaluations |
 | [Incubator-SmartContracts](https://github.com/AOSSIE-Org/Incubator-SmartContracts) | Smart contracts and their frontends |
-| [Incubator-ResilientInfrastructure](https://github.com/AOSSIE-Org/Incubator-ResilientInfrastructure) | Self-hostable, federated and peer-to-peer servers |
+| [Incubator-ResilientInfrastructure](https://github.com/AOSSIE-Org/Incubator-ResilientInfrastructure) | Infrastructure without single points of failure: federated, peer-to-peer, offline-first and self-hosted |
 | [Incubator-Other](https://github.com/AOSSIE-Org/Incubator-Other) | Everything else |
 
 Each contributor works in a folder of their own (`projects/<github-username>/<project-name>/`),
