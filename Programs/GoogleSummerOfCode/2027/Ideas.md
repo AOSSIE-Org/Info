@@ -8,7 +8,8 @@ Before choosing an idea, read our [contribution rules](../../../CONTRIBUTING.md)
 [How to Choose What to Work On](../HowToChooseWhatToWorkOn.md).
 
 Our themes and ideas are **not exhaustive**. We encourage you to conceive your own ideas, even
-outside our themes. What matters is that your project is useful, complete and polished, and that
+outside our themes. The list is also **not final**: we may keep adding ideas until the
+application deadline. What matters is that your project is useful, complete and polished, and that
 you can make the case for it. Discuss your idea in public on
 [Discord](https://discord.gg/hjUhu33uAn).
 
@@ -36,6 +37,13 @@ projects.
 | Sustainability | Protect the environment and raise awareness of our planet's nature |
 | Communication | Build open, free and censorship-resistant communication infrastructure |
 | Governance and Management | Ease community and team work |
+
+## Ideas and your proposal
+
+Most ideas below are small. Thanks to AI, some get completed by contributors already during the
+application phase. Your proposal may therefore combine several ideas, or extend an idea beyond the
+scope described here. Whatever you propose, it must aim to finish and polish everything you
+build, and to get it adopted by users.
 
 ## Ideas for mature projects
 

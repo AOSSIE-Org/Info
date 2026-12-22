@@ -56,6 +56,9 @@ half done. Be honest about the time you have and about what you can do with your
 
 ## Mature or incubating?
 
+These are not mutually exclusive choices. We welcome contributors who want to work on projects of
+both kinds, for example contributing to a mature project while building an incubating one.
+
 **Choose a mature project** when its users need what you want to build, when its maintainers
 agree that it is needed, and when you are ready to learn its codebase deeply enough to judge what
 an AI suggests for it. Do not open pull requests just to be seen contributing: contribute what the
