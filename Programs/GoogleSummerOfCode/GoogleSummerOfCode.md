@@ -1,132 +1,100 @@
 # Google Summer of Code
 
-AOSSIE has been participating in Google Summer of Code since 2016 and some of our admins and mentors have been participating since 2011. 
-We are grateful for the support that Google has provided to our organization over all these years.
-We abide strictly by all the rules of the GSoC program, to uphold the excellence of the program. 
-In addition to the rules, terms and conditions required by Google, 
-AOSSIE also requires all mentors and contributors to abide to the guidelines and rules described below.
+AOSSIE has taken part in Google Summer of Code (GSoC) since 2016, and some of our admins and mentors
+since 2011. We are grateful to Google for its support over all these years. We follow all of
+GSoC's rules, and, in addition, the rules below.
 
-## Application Form
+Before applying, read:
 
-To apply for GSoC with AOSSIE, please fill our [GSoC Application Form](https://forms.gle/tV7xwJVVrCrqosvD7) and follow all the instructions there.
+- our [contribution rules](../../CONTRIBUTING.md), in particular on
+  [communication](../../CONTRIBUTING.md#communication), [using AI](../../CONTRIBUTING.md#using-ai)
+  and [incubation](../../CONTRIBUTING.md#incubation);
+- the essay [AI-Enhanced Software Development](../../Essays/AI-Enhanced-Software-Development.md)
+  and [Project Statuses](../../ProjectStatuses.md);
+- this year's [ideas](Ideas.md), and [How to Choose What to Work On](HowToChooseWhatToWorkOn.md).
 
-Please read this whole file carefully before.
+## Applying
 
+Fill in our [GSoC Application Form](https://forms.gle/tV7xwJVVrCrqosvD7). (TODO: This form is
+from 2026, and a new one will be provided eventually.)
 
-## AOSSIE Repos
+You may work on a [mature project](../../ProjectStatuses.md#mature), with pull requests to its
+repo, or on an [incubating project](../../ProjectStatuses.md#incubating) of your own, submitted
+to one of our incubator repos. Both count, and so do contributions to any other
+[AOSSIE-Org](https://github.com/AOSSIE-Org) repo, whenever you made them: list them all in your
+application. Each idea may ask for specific work during the application phase.
 
-AOSSIE is an umbrella organization for projects hosted at https://github.com/AOSSIE-Org .
+AOSSIE only accepts **large** projects with a duration of **22 weeks**. The extra weeks leave room
+for roadblocks, illness and delays, but plan to complete most of your project in the first 12
+weeks, when you are likely to have more free time.
 
-Contributions to any repo there count for GSoC selection.
+## Selection criteria
 
+We look for contributors who finish what they start, who direct AI well instead of relaying it,
+and who will stay on as maintainers and mentors after GSoC. We judge:
 
-## Selection Criteria
+- **What you built:** how useful, complete and polished it is, and whether it shows that you can
+  do what you propose. Quality matters, not the number of pull requests.
+- **How you built it:** your understanding of the project, beyond what an AI can tell you, and the
+  quality of your prompts and of your decisions.
+- **How you work with others:** how you respond to feedback and how you help other contributors.
+- **Your proposal:** what you will do during the coding period, and why. AI-generated spam
+  proposals are rejected.
 
-Please read our [AI Usage Policy](../../CONTRIBUTING.md#using-ai) carefully and adhere to its principles and rules.
+We also take mentoring capacity into account: if too many candidates choose the same project, we
+may be unable to select even excellent ones. Perseverance counts: many contributors who were not
+selected one year were selected in a later one.
 
-The main selection criteria are:
+## Fairness and conflicts of interest
 
-* Understanding the project beyond what an LLM can tell you is a must. Do not let LLMs define the "how."
-* Pull Requests made to projects in any of the above-mentioned GitHub spaces.
-   * We take into account the quality, quantity and difficulty of the submitted PRs.
-      * Quality of the PR involves not only quality of the code itself, but also of the PR's scope, the PR's description and PR's readiness.
-      * Submitting PRs with code that was AI-generated is allowed, but you must be responsible for the code. Use AI responsibly.
-      * Spamming our repos with untested, broken, AI-generated code will make you ineligible.
-   * We also take into account whether the submitted PRs demonstrate that you have the skill to do what you are proposing.
-      * While using AI to generate code is allowed and even encouraged, since it may increase productivity, we are looking for contributors who are more than just "AI pilots".
-   * We also take into account your behavior during the PR review process, such as your ability to improve your PR based on feedback in our reviews of your PR.
-   * Pull requests made to any of our projects count, even if the project is not related to your proposal or if the project is not going to participate in GSoC. In fact, we like contributors who contribute to our organization as a whole and not just to a single project. 
-* Quality of the Proposal
-   * AI-generated spam proposals will have no chance of acceptance.
-   * Our GSoC ideas are intentionally a bit vague, so that you need to fill many gaps yourself with the help of mentors during the application phase.
+Our rules here are stricter than Google's. Candidates who break them may become ineligible.
 
-We also take mentoring capacity and project capacity into account. So, if too many candidates apply with proposals related to the same project and 
-that project does not have capacity to have many contributors simultaneously or does not have enough mentors, then we may be unable to select even excellent candidates.
+- Mentors and candidates communicate only in public, on our Discord. If you are a candidate and
+  had any private communication with a mentor, even unrelated to GSoC or by coincidence,
+  disclose it in your application.
+- Contributors who took part in GSoC with AOSSIE before cannot apply again.
+- Mentors disclose to the admins, before the application phase, any affiliation (even temporary or
+  unpaid) with an entity from which candidates may apply, including universities they studied
+  at. Candidates disclose having attended a talk by an AOSSIE mentor. Mentors who talk about GSoC
+  or AOSSIE in public (videos, events) tell the admins. Tell the admins about any other
+  potential conflict of interest.
+- Proposals are evaluated only by mentors without a potential conflict of interest with the
+  candidate. If there is no such mentor, the proposal is not selected.
+- Candidates do not pretend to be mentors, intimidate or harass other candidates, criticize their
+  work, discourage them from applying, or seek any other unfair advantage.
 
-We appreciate perseverance. We have had many cases of candidates who did not get selected in one year, but continued contributing and got selected in another year. We take into account all your PRs, independently of when they were made. Please list them all in your application.
+Mentors are volunteers with other responsibilities, so answers may take time. Do not read delays
+as a judgment of you or your work. If you suspect a rule is being broken, contact the admins.
 
-We are looking for long-term maintainers, not just GSoC participants. Your ability to guide and support others matters.
+## Coding period
 
-# Project Size and Length
+Each week, you must:
 
-Google allows different project sizes and lengths.
+- push your progress, so that your mentors can see it (commits to your pull request, or new pull
+  requests);
+- attend our weekly meeting;
+- post an update in your project's public Discord channel;
+- post about your progress on X/Twitter and LinkedIn.
 
-AOSSIE strongly prefers **large** projects with a duration of **22 weeks**. 
+To pass an evaluation, you may have missed any of these in at most 33% of the weeks before it,
+unless you have finished your project ahead of schedule. Do not leave the work for the end:
+your mentors need time to evaluate it. Once during the coding period, present your project in a
+weekly meeting.
 
-Larger projects are better, because the administrative overhead is the same independently of the project size, but a larger project size allows more significant contributions. This is better both for AOSSIE and for the contributor, who will have more interesting results to show.
+For the **final evaluation**, in addition to Google's requirements, you must record a demo video
+for your project's users (see our [video guide](../../Guides/Videos.md)), record a video explaining
+what you did during GSoC, and fill in our internal feedback form. The
+[`gsoc-final-report` skill](skills/README.md) helps with the final report.
 
-A duration of 22 weeks allows recovery from unexpected challenges (roadblocks in the project itself, personal issues, health issues, communication delays, ...). We strongly encourage that you select 22 weeks as the duration for your project, but plan to complete most of it in the first 12 weeks (during the summer vacation period, when you are likely to have more free time). 
+Take ownership of your work: keep in touch with your mentors, and keep making progress when they
+are unavailable for a few days. They should not have to chase you.
 
+## Talking about GSoC
 
-# Rules to Ensure Fairness and Prevent Conflicts of Interest
+Whatever your role in AOSSIE, you must **not** share tips on how to be selected for GSoC, nor take
+part in anything (podcast, interview, video, article, course, newsletter, ...) that promises to help
+people get into GSoC ("crack GSoC" and similar), even if you make no such promise yourself.
 
-AOSSIE is interested in selecting the best contributors according to the criteria above. Favoritism, bias and conflict of interest have no place in our selection process.
-
-Our rules to prevent conflicts of interests are stricter than Google's. In addition to all the rules by Google, AOSSIE's mentors, contributors and candidates must also respect the following rules to be eligible:
-
-* All communications between mentors and candidates must occur through our communication channels. See our [Communication Guidelines and Rules](../../CONTRIBUTING.md#communication) for more details. If you are a candidate who had any form of private communication with any mentor, even if not related to GSoC and even if merely coincidental, you must disclose this in your application.
-* A contributor who participated in GSoC in a previous year with AOSSIE is not eligible to apply again for GSoC with AOSSIE.
-* If you are a mentor with any affiliation or relationship, even if temporary and even if unpaid, with any entity from where there might be candidates applying for GSoC with AOSSIE, you must disclose this relationship to an admin prior to the GSoC application phase.
-   * Failure to disclose may lead to the ineligibility of candidates from that entity.
-* If you are a mentor, you are welcome and encouraged to talk about GSoC and AOSSIE online (e.g. in YouTube videos) or in local events (e.g. hackathons). However, if you do, you must inform the admins. If you are candidate who attended a talk by an AOSSIE mentor, you must disclose this to admins.
-* Contributors and mentors from the same university or institution, even if already graduated, are considered to have a potential (even if not actual) conflict of interest. Such potential conflicts of interest must be disclosed to admins.
-   * Failure to disclose may lead to ineligibility of the candidate.
-* For any other types of potential conflict of interest not explicitly listed above, admins should be informed.
-* Proposals will only be evaluated by mentors who do not have any potential conflict of interest with the candidates. If there are no mentors capable of evaluating the application without a potential conflict of interest, the application will not be selected. 
-
-If you suspect that these rules are being violated, please contact AOSSIE's admins.
-
-
-# Rules for the Application Phase
-
-If you are a candidate:
-* do not pretend to be a mentor.
-* do not try to intimidate or harass other candidates.
-* do not criticize the contributions of other candidates.
-* do not try to persuade other candidates not to apply.
-* do not try, by any means, to gain any unfair competitive advantage over other candidates.
-
-We are looking for honest, cooperative contributors. The behaviours described above are incompatible with what we are looking for.
-
-Keep in mind that mentors are volunteering their time and also have other responsibilities. 
-Because of this, there may be delays in answering your questions and reviewing your pull requests.
-Do not interpret such delays negatively about you or your contributions.
-
-
-
-# Rules for the Coding Period
-
-During the coding period, the selected contributors will be required to **show weekly progress**, by doing all of the following:
-
-* Submit at least one PR per week.
-   * Break down your project and plan your project's timeline to ensure that you can submit at least one PR per week.
-   * Small PRs, which are easier to review by your mentors and peers, are a good coding habit in collaborative software development. If you submit a huge PR just before an evaluation deadline, you may fail even if the PR completes the project. It is your responsibility to ensure that your mentor has sufficient time to evaluate whether you completed your project, and the best way to do this is by submitting small PRs weekly.
-* Attend our weekly meetings.
-* Communicate at least once per week with your mentors through messages in the public discord channel of your project.
-* Write a post in Twitter and LinkedIn about your weekly progress.
-
-In order to pass an evaluation, the number of weeks in which you do not do any of these tasks should not be greater than 33% of the weeks preceding your evaluation, unless you have completed your project ahead of schedule.
-
-Furthermore, **once during the coding period**, you will have to present your project in one of the weekly meetings.
-
-For the **final evaluation**, in addition to the requirements by Google, AOSSIE requires that you:
-* Record a demo video for end-users of your project.
-* Record a video explaining what you have done in GSoC.
-* Fill an internal feedback form.
-
-Throughout the coding period, keep in mind that mentors are volunteering their time and also have other responsibilities. 
-Because of this, they may not always be able to check in frequently. It is your responsibility to maintain contact with the mentors.
-The mentors should not have to chase you to find out about your progress.
-Contributors should take ownership of their work and continue making progress even if the mentor is unavailable for a few days.
-
-
-# External Communication about GSoC Selection Procedure
-
-If you contribute to AOSSIE in any way (as an admin, mentor, student, contributor), 
-you are **not** allowed to:
-* share tips on how to be selected for GSoC.
-* engage with any form of communication (such as, non-exhaustively, podcast, interview, video, article or post) in any kind of medium (such as, non-exhaustively, channel, newsletter, publication, course, mentoring organization, ...) that promises people to help them be accepted at GSoC (such as "crack GSoC" and similar statements), even if your engagement itself does not make such promises.
-
-You may talk about AOSSIE and its projects and, if you are asked or if you want to say something about AOSSIE's selection procedure, you may refer people to https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/GoogleSummerOfCode.md and, more generally, https://github.com/AOSSIE-Org/Info/ . This is where all official information about AOSSIE's selection procedure can be found.
-
-This is a very strict rule. If in doubt about whether some communication of yours might be against this rule, please contact AOSSIE's admins firstly.
+You may talk about AOSSIE and its projects. For our selection procedure, point people to this file
+and to the [Info repo](https://github.com/AOSSIE-Org/Info), the only official sources. This
+rule is strict: if in doubt, ask the admins first.

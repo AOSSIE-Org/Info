@@ -1,94 +1,56 @@
-# AOSSIE's Idea List for Google Summer of Code 2027
+# AOSSIE's Ideas for Google Summer of Code 2027
 
-**Attention: do not spam our repos with unsolicited AI-generated issues and PRs!**
+**Do not spam our repos with unsolicited AI-generated issues and pull requests.**
 
-As an umbrella organization since its inception 11 years ago, AOSSIE has many projects and many ideas for new projects. Until recently, we have tried to maintain a uniform GSoC selection procedure for all our projects. We asked GSoC applicants to contribute PRs to our repos, and the selection criteria emphasized the number and quality of PRs. This approach was not unique to AOSSIE. Many GSoC orgs had similar approaches resulting from an evolutionary process over time. It is an approach that was found to work in practice. 
+Before choosing an idea, read our [contribution rules](../../../CONTRIBUTING.md), the essay
+[AI-Enhanced Software Development](../../../Essays/AI-Enhanced-Software-Development.md),
+[Project Statuses](../../../ProjectStatuses.md), our [GSoC rules](../GoogleSummerOfCode.md) and
+[How to Choose What to Work On](../HowToChooseWhatToWorkOn.md).
 
-However, with the popularization of AI for generation of code, this approach became vulnerable to floods of issues and PRs in the past two years. This caused an excess of maintenance overhead. A significant amount of time had to be spent triaging and closing duplicate and low-value issues and PRs.
+Our themes and ideas are **not exhaustive**. We encourage you to conceive your own ideas, even
+outside our themes. What matters is that your project is useful, complete and polished, and that
+you can make the case for it. Discuss your idea in public on
+[Discord](https://discord.gg/hjUhu33uAn).
 
-Clearly a new approach is needed. But the best approach is not known yet. And it may well be that there is no single approach that fits all orgs and all projects anymore. Therefore, this year, we will let each idea set its own procedure and criteria, according to its needs.
+Ideas come in two kinds, following our [project statuses](../../../ProjectStatuses.md):
 
-The key principle stays the same: we want contributions and we want the application phase to be valuable for you, for AOSSIE and for open-source software in general, independently of whether you succeed in getting a spot in GSoC.
+- **Mature:** work on a project that has its own repo. Contribute pull requests to it during the
+  application phase.
+- **Incubating:** build a new project, or a new version of an existing one, in one of our
+  incubator repos. Submit it during the application phase, following that repo's README.
 
+## Themes of interest
 
-* [Project-Specific Ideas, Grouped by Theme](#project-specific-ideas-grouped-by-theme-and-tagged-by-skillset)
-* [Organization-Wide Ideas](#organization-wide-ideas)
+These are the areas in which AOSSIE has been active and where we would most like to see new
+projects.
 
+| Theme | Goal |
+|-------|------|
+| Open Money | Research and develop open-source money |
+| Economic and Financial Stability | Improve economic and financial stability in decentralized finance |
+| Security | Make software, and smart contracts in particular, safer and easier to trust |
+| AI-Powered Apps | Help people benefit from AI more easily |
+| User-Empowering "Sunny" Tools | Let people do on their own devices what usually requires cloud services |
+| Trust | Let people trust the people and sources of knowledge they rely on |
+| Education | Help people learn |
+| Sustainability | Protect the environment and raise awareness of our planet's nature |
+| Communication | Build open, free and censorship-resistant communication infrastructure |
+| Governance and Management | Ease community and team work |
 
-## Project-Specific Ideas, Grouped by Theme and Tagged by Skillset
+## Ideas for mature projects
 
-Project-specific ideas are ideas where the contributor is expected to focus on a single project, while taking care of all aspects of the project. These ideas are suitable for contributors who are generalists and interested in using all technical competence areas required by the project.
+| # | Title | Description |
+|---|-------|-------------|
+| M1 | Better security review skills | Improve the [`security-review`](https://github.com/AOSSIE-Org/.skills/tree/main/plugins/maintainer/skills/security-review) and [`security-remediation`](https://github.com/AOSSIE-Org/.skills/tree/main/plugins/maintainer/skills/security-remediation) skills in [AOSSIE-Org/.skills](https://github.com/AOSSIE-Org/.skills), which our maintainers use to review code, smart contracts in particular. Make them find more real vulnerabilities, with fewer false positives, and fix them well. In each pull request, explain in your own words why the change is an improvement and how you measured it (e.g. on contracts with known vulnerabilities), and include the transcript of your AI session. |
+| M2 | Security of our smart contracts | Find and fix security issues in the smart contracts of mature projects of the [Stability Nexus](https://github.com/StabilityNexus/) (an organization that supports AOSSIE). Anyone can ask an AI to list possible issues; we want contributors who understand the code, decide which issues are real and critical, discuss fixes with us, and submit fixes with tests that prove them. A few important findings are worth more than many minor ones. |
+| M3 | Secure and minimal CI/CD | Review the GitHub workflows of our repos and of our shared [`.github`](https://github.com/AOSSIE-Org/.github) and [Template-Repo](https://github.com/AOSSIE-Org/Template-Repo), and make them more secure (e.g. permissions, untrusted input, `pull_request_target`, pinned actions) while keeping them few, fast and focused on what matters. Propose only changes you know are worth it: discuss them on Discord before opening pull requests, and do not forward lists of AI suggestions. |
 
-The skillset needed in each idea is shown in brackets.
+## Ideas for incubating projects
 
-### Theme: Open Money
+| # | Title | Description |
+|---|-------|-------------|
+| I1 | LLM-powered web app | Build a web app that uses an LLM to do a task you care about, in a way that is better than prompting an LLM directly: it holds a complex prompt that users could not, or would not want to, write; it post-processes the output (formats, charts, ...); it lets users click, drag or draw instead of typing; or it saves many users from repeating the same work. Submit it to [Incubator-ProgressiveWebApps](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps). It must be a client-side app deployed to GitHub Pages, with no server, and let users choose between a browser-based model, a local model (e.g. Ollama) and a cloud model with their own key. It must be minimal, intuitive and polished: logo and favicon, SEO, terms of use and privacy pages, a footer about the project and AOSSIE, share and donate buttons, and a good README. In your proposal, say what you will do in the coding period once the app is complete. |
+| I2 | Smart-contract analysis for end users | Most users cannot read smart contracts and must rely on audits, which are expensive and have become gatekeepers. Build an app that lets users point their own AI at a contract (a repo, or a deployed contract in a block explorer) and get a clear analysis of what it does and of its risks, before they use it. Submit it to [Incubator-ProgressiveWebApps](https://github.com/AOSSIE-Org/Incubator-ProgressiveWebApps): a client-side app deployed to GitHub Pages, with no server, where users bring their own key or use a local or browser-based model. It may come with skills that help general users analyse contracts with their own AI agents. |
 
-**Theme goal:** research and develop open source money. 
-
-**Ideas:**
-  -  _{Blockchain}_ _{Web}_
-
-
-### Theme: Decentralized Economic and Financial Stability
-
-**Theme goal:** improve economic and financial stability in DeFi.
-
-**Ideas:**
-  - [TODO](TODO.md) _{Blockchain}_ _{Web}_
-
-
-### Theme: AI-Powered Apps
-
-**Theme goal:** enable people to benefit from AI more easily.
-
-**Ideas:**
-  - [LLM-Powered Web Apps](Ideas/LLMPoweredWebApps.md) _{AI}_ _{Web}_
-
-
-### Theme: Education
-
-**Theme goal:** help people learn.
-
-**Ideas*:* 
-  - [TODO](TODO.md) _{AI}_ _{Web}_
-
-
-### Theme: Communication
-
-**Theme goal:** build open, free and censorship-resistant communication infra-structure. 
-  - [TODO](TODO.md) _{Mobile}_
-
-
-### Theme: Governance and Management
-
-**Theme goal:** ease community and team work.
-  - [TODO](TODO.md)  _{Web}_
-
-
-### Theme: TODO
-
-
-## Organization-Wide Ideas
-
-Org-wide ideas are ideas where a single contributor will contribute to many of our projects, but focusing on a single aspect in every project. These ideas are particularly suitable for contributors who prefer to specialize in a single technical competence area and who have the soft skills to interact effectively with contributors and mentors from many projects.
-
-TODO: The links below are from GSoC 2026. We need to check whether some of tehm are still relevant for GSoC 2027.
-
-- [Security of Smart Contracts](Ideas/SecurityOfSmartContracts.md)
-- [DevOps](../2026/Ideas/DevOps.md)
-- [Fundraising and Monetization](../2026/Ideas/FundraisingMonetization.md)
-- [Redundancy and Choice for External Dependencies](../2026/Ideas/Choice.md)
-- [Making our Projects Independent from Cloud Services](../2026/Ideas/LessCloud.md)
-- [Better UI/UX for our Projects](../2026/Ideas/UI.md)
-- [Design and Implement Great-Looking Landing Pages for our Projects](../2026/Ideas/LandingPages.md)
-- [SEO, Social Sharing and Marketing](../2026/Ideas/SEO.md)
-- [Operation Phoenix](../2026/Ideas/Phoenix.md)
-
-
----
-
-
-If you are mentor, propose your idea by using our [Idea Template](../Template.md)
-to [this folder](Ideas/)
-and then add a link to your file in the list above. Inform the admins in Discord.
-Admins may modify or remove your ideas.
+Mentors: to add an idea, open a pull request that adds a row to the bottom of one of the tables above, and tell
+the admins on Discord. Admins may change or remove ideas.
