@@ -29,6 +29,7 @@ follow them; breaking them may lead to moderation. Changes are announced in
 | [Essays/AI-Enhanced-Software-Development.md](Essays/AI-Enhanced-Software-Development.md) | Why we are adapting our processes to AI, and the incubator repos |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Expected behaviour |
 | [Roles.md](Roles.md) | Contributors, triageurs, ideators, mentors, maintainers, admins, social media managers, evangelists, and how to show your role on LinkedIn |
+| [ProjectStatuses.md](ProjectStatuses.md) | Incubating, mature and archived projects, and how projects move between them |
 | [Programs/GoogleSummerOfCode](Programs/GoogleSummerOfCode/) | Rules and ideas for GSoC applicants, contributors and mentors |
 | [Brand/Brand.md](Brand/Brand.md) | Logos, colors, fonts, templates, social media posts and media assets |
 | [Guides/Local-AI-Setup.md](Guides/Local-AI-Setup.md) | Local agentic coding with VS Code and Ollama |
