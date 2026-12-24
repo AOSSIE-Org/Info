@@ -108,7 +108,8 @@ Each contributor works in a folder of their own (`projects/<github-username>/<pr
 so you do not depend on anyone's review to make progress. Mentors help with planning, prompting,
 choosing between options and polishing rather than with line-by-line code review. Submit projects
 that are complete and polished, with screenshots, a video and the prompts you used; projects that
-are merely generated are treated as spam. Each repo's `README.md` explains what it expects and
+are merely generated are treated as spam. Build with our
+[project requirements](ProjectRequirements.md) in mind from the first day. Each repo's `README.md` explains what it expects and
 how to submit.
 
 A folder of your own is not a reason to work in isolation. Share your plans and progress on Discord,

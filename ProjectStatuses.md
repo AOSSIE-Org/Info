@@ -62,7 +62,9 @@ deliberate. **To graduate, a project should:**
 
 - be useful to real users, who use it, and be clearly better than the alternatives in some way
   that matters to them, including our other mature projects;
-- be complete and polished, with screenshots, a video, accurate documentation and tests;
+- meet our [project requirements](ProjectRequirements.md): every **Start** and **Release** item that
+  applies to incubating projects, as shown in its `ProjectStatus.md`, with screenshots and a video
+  in its README;
 - follow AOSSIE's values: local-first where possible, users bring their own keys, a choice
   between providers;
 - have at least one committed [maintainer](Roles.md#maintainer), and preferably a
@@ -74,7 +76,7 @@ These are minimum requirements; admins decide. To propose a graduation, the proj
 mentor posts on Discord with a link to the project and how it meets each point above. Admins
 may ask for more work first. When a project graduates, the admins create its repo from
 [Template-Repo](https://github.com/AOSSIE-Org/Template-Repo), and its author moves the project
-there.
+there and then meets the "Mature only" requirements.
 
 A mature project's repo follows the usual rules for pull requests in our
 [contribution rules](CONTRIBUTING.md). New versions of a mature project may still be built in
