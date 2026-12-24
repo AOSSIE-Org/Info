@@ -23,7 +23,8 @@ finished. Both are valuable; decide which you want more now.
 
 **Do you enjoy building alone, or with others?** In a mature project, you work within decisions
 that others made, and you coordinate with its maintainers and other contributors. In an
-incubating project, you decide, and you carry the whole responsibility.
+incubating project, you decide, and you carry the whole responsibility, but you still exchange
+ideas, feedback and help with other contributors.
 
 **Will you still care after GSoC?** We look for people who stay on as maintainers and mentors.
 Choose something you would like to keep working on.
@@ -31,14 +32,16 @@ Choose something you would like to keep working on.
 ## About the project
 
 **Does it solve a real problem, for real users?** Name the users and the problem. If you cannot,
-keep looking.
+keep looking. Then check with the users themselves: talk to some of them, let them try an early
+version, and let their feedback shape what you build next.
 
 **Does it already exist?** Search first: among our projects, in other open-source projects and in
 products. If something good already exists, contributing to it is usually better than starting
 again. Start a new project when you can do clearly better in a way that matters to users.
 
 **Would users rather just ask an AI?** Many apps are now pointless, because users can get the same
-result by prompting an AI. An app is still worth building when, for example:
+result by prompting an AI, or have an AI build an app just for them. An app is still worth
+building when, for example:
 
 - it holds a complex prompt that users could not write, or would not want to write every time;
 - it post-processes the AI's output into something more useful: formatted data, charts, files;

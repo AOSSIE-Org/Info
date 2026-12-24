@@ -72,6 +72,17 @@ has become easy, a project that was merely generated has little value. What we a
 is the part that is still hard: a good idea, careful direction, testing by a person who actually
 uses the result, and polish. Projects that are straightforward AI output will be treated as spam.
 
+## Collaboration still matters
+
+Working in a folder of your own does not mean working in isolation. What needs to change is how we
+collaborate, so that nobody has to wait for anybody else. Share your plans and progress in public,
+try out each other's projects, exchange ideas, prompts and skills, and join forces when you are
+solving the same problem.
+
+Listen to users too. Release a small but polished version early, let the people it is meant for
+try it, and let their feedback decide what to build next, or whether to continue at all. An AI
+can build almost anything you ask for, but it cannot tell you whether anyone needs it.
+
 ## Pull requests are still welcome
 
 None of this abolishes pull requests to our existing projects, especially to those that are
@@ -83,5 +94,5 @@ time and of the mentors' time.
 
 ## In a nutshell
 
-Less discussion and less reviewing. More prototyping, more coding, more new ideas, and more
-projects ready for users. All of it powered by AI.
+Less waiting and less line-by-line reviewing. More prototyping, more new ideas, more feedback from
+users, more helping each other, and more projects ready for users. All of it powered by AI.

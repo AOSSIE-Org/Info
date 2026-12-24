@@ -109,9 +109,15 @@ so you do not depend on anyone's review to make progress. Mentors help with plan
 choosing between options and polishing rather than with line-by-line code review. Submit projects
 that are complete and polished, with screenshots, a video and the prompts you used; projects that
 are merely generated are treated as spam. Each repo's `README.md` explains what it expects and
-how to submit. The essay
-[AI-Enhanced Software Development](Essays/AI-Enhanced-Software-Development.md) explains why we
-are doing this, and [Project Statuses](ProjectStatuses.md) explains how incubating projects can
+how to submit.
+
+A folder of your own is not a reason to work in isolation. Share your plans and progress on Discord,
+try out and comment on each other's projects, and join forces with people solving the same
+problem. Seek feedback from users early, to check that they need your project and to decide what
+to improve.
+
+The essay [AI-Enhanced Software Development](Essays/AI-Enhanced-Software-Development.md) explains
+why we are doing this, and [Project Statuses](ProjectStatuses.md) explains how incubating projects can
 graduate into repos of their own.
 
 PRs to our existing projects remain welcome when they fix a clear bug or add something people
